@@ -33,7 +33,6 @@ def head(title, extra_js=''):
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@400;500&display=swap">
   <link rel="stylesheet" href="/css/styles.css">
   <script src="/js/cursor.js" defer></script>
-  <script src="/js/site.js" defer></script>
   <script src="/js/visits.js" defer></script>{extra_js}
 </head>'''
 
@@ -75,7 +74,7 @@ def shell(title, active_slug, main_html, extra_js=''):
 {sidebar(active_slug)}
     <main class="main">
 {main_html}
-      <footer class="foot"><a href="#" id="toTop">↑ Back to Top</a></footer>
+      <footer class="foot"><a href="/">Back to Grid</a></footer>
     </main>
   </div>
   </div>
